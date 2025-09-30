@@ -15,10 +15,10 @@ const InteractiveGround = ({ playerPosition, onInteraction }) => {
       content: {
         title: '📞 Contact Information',
         details: [
-          '📧 Email: contact@footballacademy.com',
-          '📞 Phone: +1 (555) 123-4567',
-          '📍 Address: 123 Football St, Sports City, SC 12345',
-          '🕒 Office Hours: Monday-Friday 9AM-6PM',
+          '📧 Email: meerutyouthfootballacdemy@gmail.com',
+          '📞 Phone: +(91) 964309660',
+          '📍 Address:Dr ambedkar College, Sector 3, Shastri Nagar, Meerut, Uttar Pradesh 250003',
+          '🕒 Office Hours: Monday-Friday 10AM-9PM',
           '💬 Live Chat Available 24/7'
         ]
       }
@@ -32,11 +32,11 @@ const InteractiveGround = ({ playerPosition, onInteraction }) => {
       content: {
         title: '🏟️ Academy Location & Facilities',
         details: [
-          '🏟️ Main Campus: Premier Sports Complex Arena',
-          '⚽ 5 Full-Size Training Fields (FIFA Standard)',
-          '🏢 Indoor Gymnasium & Fitness Center',
-          '🚗 Free Parking Available (200+ spaces)',
-          '🚌 Public Transport: Metro Line 3, Bus Routes 15, 22, 31'
+          '🏟️ Main Campus: Dr ambedkar College, Sector 3, Shastri Nagar, Meerut, Uttar Pradesh 250003',
+          '⚽ 1 Full-Size Training Field',
+          '🏢 Gymnasium ',
+          '🚗 Free Parking Available',
+          '🚌 Public Transport: Bus stop : Tejgarhi'
         ]
       }
     },
@@ -49,7 +49,7 @@ const InteractiveGround = ({ playerPosition, onInteraction }) => {
       content: {
         title: '🏆 Our Achievements & Awards',
         details: [
-          '🥇 National Youth Championship 2023',
+          '🥇 10players to top academies in past year',
           '🏆 Regional Cup Winners 2022 & 2021',
           '⭐ Best Youth Academy Award 2021',
           '🌟 100+ Professional Players Graduated',
@@ -69,8 +69,7 @@ const InteractiveGround = ({ playerPosition, onInteraction }) => {
           '👤 120 Active Players Currently Enrolled',
           '👦 Youth Program: Ages 6-12 (40 players)',
           '🧒 Junior Program: Ages 13-15 (45 players)',
-          '👨‍🦱 Senior Program: Ages 16-18 (35 players)',
-          '🌍 International Players from 8 Countries'
+          '👨‍🦱 Senior Program: Ages 16-18 (35 players)'
         ]
       }
     },
@@ -83,7 +82,7 @@ const InteractiveGround = ({ playerPosition, onInteraction }) => {
       content: {
         title: '👨‍🏫 Our Coaching Staff',
         details: [
-          '🎖️ 15 Professional Coaches on Staff',
+          '🎖️ 3 Professional Coaches on Staff',
           '🏅 UEFA A & B License Certified',
           '🌟 FIFA Coaching Badges',
           '📖 Specialized Training Programs',

@@ -1,7 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  // If your repo is github.com/shubhhxmxx/FootballAcademy
+  base: '/FootballAcademy/',
+  plugins: [react()]
 })

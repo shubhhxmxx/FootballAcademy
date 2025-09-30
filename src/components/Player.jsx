@@ -17,8 +17,8 @@ const Player = ({ onPositionChange }) => {
   });
 
   // Load models
-  const playerModel = useFBX('/models/player.fbx');
-  const dribbleModel = useFBX('/models/Dribble.fbx');
+  const playerModel = useFBX(import.meta.env.BASE_URL + 'models/player.fbx');
+  const dribbleModel = useFBX(import.meta.env.BASE_URL + 'models/Dribble.fbx');
 
   // Setup animations when models load
   useEffect(() => {

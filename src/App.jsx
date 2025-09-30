@@ -216,7 +216,7 @@ const App = () => {
       {showWelcome && (
         <div className="welcome-message" onClick={() => setShowWelcome(false)}>
           <div className="welcome-content">
-            <h1>⚽ Welcome to Football Academy</h1>
+            <h1>⚽ Welcome to Meerut Youth Football Academy</h1>
             <p>Use <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move around and discover our interactive areas!</p>
             <div className="welcome-hint">
               Press <kbd>H</kbd> for help • Click to dismiss
